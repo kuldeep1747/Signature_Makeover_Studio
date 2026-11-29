@@ -4,11 +4,11 @@ const siteConfig = {
   artist: 'Deepika Patel',
   tagline: 'Your Dream Bridal Look Starts Here',
   description: 'Professional Bridal Makeup Artist in Indore',
-  siteUrl: 'https://your-site-name.netlify.app', // update after deploy
-  phone: '+91 90000 00000',
-  whatsapp: '919000000000', // country code + number, digits only
-  email: 'hello@example.com',
-  address: 'Shop No. 00, Your Street, Your City, State - 000000',
+  siteUrl: 'https://signature-makeover-studio.netlify.app', // update after deploy
+  phone: '+91 92852694454',
+  whatsapp: '9192852694454', // country code + number, digits only
+  email: 'signaturenakeover@gmail.com',
+  address: '𝐈𝐧𝐝𝐨𝐫𝐞, 𝐌𝐏',
   mapsUrl: 'https://maps.google.com/?q=your+parlour+address',
   instagram: 'https://www.instagram.com/signature_makeover_studio_?gwpx=MW93Y21uZGI1cTc4aA%3D%3D',
   hours: [['Monday – Saturday', '10:00 AM – 8:00 PM'], ['Sunday', 'By appointment only']],
